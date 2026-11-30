@@ -24,7 +24,7 @@ Big Country                 East Of Eden                                        
 Big Country                 Just A Shadow                                               1
 Billy Idol                  Eyes Without A Face                                        10
 Billy Joel                  The Longest Time                                            2
-Bob Marley and The Wailers  Could You Be Loved                                        175
+Bob Marley and The Wailers  Could You Be Loved                                        176
 Bob Marley and The Wailers  Redemption Song                                             1
 Bob Marley and The Wailers  Three Little Birds                                         81
 Bodysnatchers               Let's Do Rock Steady                                       10
@@ -45,9 +45,9 @@ Clash                       I Fought The Law                                    
 Clash                       Train In Vain                                               1
 Cool Notes                  In Your Car                                                 1
 Creatures                   Miss The Girl                                               2
-Culture Club                I'll Tumble 4 Ya                                            2
+Culture Club                I'll Tumble 4 Ya                                            3
 Cure                        A Forest                                                    3
-Cure                        In Between Days                                            69
+Cure                        In Between Days                                            70
 Cure                        Just Like Heaven                                           92
 Cure                        Lullaby                                                    10
 Cure                        The Walk                                                    1
@@ -60,7 +60,7 @@ De La Soul                  Me Myself & I                                       
 Deacon Blue                 Love And Regret                                             1
 Debbie Gibson               Foolish Beat                                                1
 Def Leppard                 Love Bites                                                 13
-Depeche Mode                Personal Jesus                                            109
+Depeche Mode                Personal Jesus                                            110
 Depeche Mode                Shake The Disease                                          12
 Desireless                  Voyage Voyage                                               1
 Devo                        Whip It                                                     1
@@ -79,7 +79,7 @@ Eurythmics                  Revival                                             
 Fleetwood Mac               Everywhere                                                165
 Fleetwood Mac               Gypsy                                                       4
 Fleetwood Mac               Seven Wonders                                               1
-Freddie Mercury             Barcelona                                                   1
+Freddie Mercury             Barcelona                                                   2
 Genesis                     No Reply At All                                             2
 George Benson               Love X Love                                                 2
 George Harrison             All Those Years Ago                                         1
@@ -106,7 +106,7 @@ Jam                         Just Who Is The 5 O'clock Hero                      
 Janet Jackson               Miss You Much                                               2
 Janet Jackson               Rhythm Nation                                              13
 Jocelyn Brown               Somebody Else's Guy                                         1
-Journey                     Don't Stop Believin'                                      218
+Journey                     Don't Stop Believin'                                      219
 Journey                     Who's Crying Now                                            1
 Judas Priest                You've Got Another Thing Comin                              1
 Kate Bush                   Sat In Your Lap                                             1
@@ -118,7 +118,7 @@ Kool and The Gang           Big Fun                                             
 Level 42                    Heaven In My Hands                                          1
 Level 42                    Take A Look                                                 1
 Lightning Seeds             Pure                                                      110
-Luther Vandross             Never Too Much                                             95
+Luther Vandross             Never Too Much                                             96
 Luther Vandross             She Won't Talk To Me                                        1
 Madness                     Shut Up                                                     2
 Madness                     The Ghost Train                                             1
@@ -155,7 +155,7 @@ Queen                       Hammer To Fall                                      
 Queen                       Las Palabras de Amor                                        2
 Queen                       Scandal                                                     1
 Queen                       The Invisible Man                                           2
-Queen                       Who Wants To Live Forever                                   9
+Queen                       Who Wants To Live Forever                                  10
 R.E.M                       Stand.                                                     85
 Rick James                  Superfreak                                                 21
 Rolling Stones              Rock and a Hard Place                                       1
@@ -172,8 +172,8 @@ Sinead O'Connor             Mandinka                                            
 Skipworth and Turner        Thinking About Your Love                                    1
 Smiths                      Ask                                                        80
 Smiths                      Heaven Knows I'm Miserable Now                             75
-Smiths                      How Soon Is Now?                                           87
-Smiths                      I Started Something I Couldn't Finish                       1
+Smiths                      How Soon Is Now?                                           88
+Smiths                      I Started Something I Couldn't Finish                       2
 Smiths                      Please, Please, Please, Let Me Get What I Want              8
 Smiths                      Stop Me If You Think You've Heard This One Before           2
 Smiths                      Stop Me If You've Heard This One Before                     8
@@ -190,7 +190,7 @@ Stevie Wonder               Do I Do                                             
 Stone Roses                 What The World Is Waiting For                               1
 Stranglers                  Always The Sun                                              8
 Style Council               Long Hot Summer                                             5
-Supertramp                  It's Raining Again                                          1
+Supertramp                  It's Raining Again                                          2
 Suzanne Vega                Left Of Center                                              1
 T'P*u                       I Will Be With You                                          1
 T'Pau                       Secret Garden                                               1
@@ -202,9 +202,9 @@ Thompson Twins              Lay Your Hands On Me                                
 Throwing Muses              Dizzy                                                       2
 Tom Browne                  Funkin For Jamaica                                          1
 Tom Petty                   Don't Come Around Here No More                              2
-Tom Petty                   Free Falling                                              192
+Tom Petty                   Free Falling                                              193
 Tone Loc                    Wild Thing                                                  1
-Tracy Chapman               Baby Can I Hold You                                        36
+Tracy Chapman               Baby Can I Hold You                                        37
 Tracy Chapman               Talkin' 'bout A Revolution                                 44
 U2                          All I Want Is You                                           2
 U2                          Bad                                                         1

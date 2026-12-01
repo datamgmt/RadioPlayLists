@@ -1,26 +1,26 @@
           artist                                  title                        play_count
 --------------------------  -------------------------------------------------  ----------
-Journey                     Don't Stop Believin'                                      219
-Talk Talk                   It's My Life                                              195
+Journey                     Don't Stop Believin'                                      221
+Talk Talk                   It's My Life                                              196
 Tom Petty                   Free Falling                                              193
-Proclaimers                 I'm Gonna Be                                              182
+Proclaimers                 I'm Gonna Be                                              183
 Bob Marley and The Wailers  Could You Be Loved                                        176
-Fleetwood Mac               Everywhere                                                165
-Daryl Hall and John Oates   You Make My Dreams                                        136
+Fleetwood Mac               Everywhere                                                166
+Daryl Hall and John Oates   You Make My Dreams                                        137
 Hall and Oates              Out Of Touch                                              113
+Lightning Seeds             Pure                                                      111
+Bon Jovi                    Bad Medicine                                              110
 Depeche Mode                Personal Jesus                                            110
-Lightning Seeds             Pure                                                      110
-Bon Jovi                    Bad Medicine                                              109
-Smiths                      This Charming Man                                         107
+Smiths                      This Charming Man                                         108
 Luther Vandross             Never Too Much                                             96
-Grandmaster Flash           The Message                                                93
-Cure                        Just Like Heaven                                           92
+Grandmaster Flash           The Message                                                94
+Cure                        Just Like Heaven                                           93
 Smiths                      How Soon Is Now?                                           88
+Bruce Springsteen           Hungry Heart                                               85
 R.E.M                       Stand.                                                     85
-Bruce Springsteen           Hungry Heart                                               84
-Bob Marley and The Wailers  Three Little Birds                                         81
+Bob Marley and The Wailers  Three Little Birds                                         82
 Queen                       Hammer To Fall                                             81
-Smiths                      Ask                                                        80
+Smiths                      Ask                                                        81
 Smiths                      Heaven Knows I'm Miserable Now                             75
 Cure                        In Between Days                                            70
 Tracy Chapman               Talkin' 'bout A Revolution                                 44

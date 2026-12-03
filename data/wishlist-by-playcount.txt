@@ -1,31 +1,31 @@
           artist                                  title                        play_count
 --------------------------  -------------------------------------------------  ----------
-Journey                     Don't Stop Believin'                                      221
-Talk Talk                   It's My Life                                              196
-Tom Petty                   Free Falling                                              193
-Proclaimers                 I'm Gonna Be                                              183
+Journey                     Don't Stop Believin'                                      222
+Talk Talk                   It's My Life                                              197
+Tom Petty                   Free Falling                                              194
+Proclaimers                 I'm Gonna Be                                              185
 Bob Marley and The Wailers  Could You Be Loved                                        176
 Fleetwood Mac               Everywhere                                                166
-Daryl Hall and John Oates   You Make My Dreams                                        137
+Daryl Hall and John Oates   You Make My Dreams                                        138
 Hall and Oates              Out Of Touch                                              113
+Bon Jovi                    Bad Medicine                                              111
+Depeche Mode                Personal Jesus                                            111
 Lightning Seeds             Pure                                                      111
-Bon Jovi                    Bad Medicine                                              110
-Depeche Mode                Personal Jesus                                            110
 Smiths                      This Charming Man                                         108
-Luther Vandross             Never Too Much                                             96
-Grandmaster Flash           The Message                                                94
+Luther Vandross             Never Too Much                                             97
+Grandmaster Flash           The Message                                                95
 Cure                        Just Like Heaven                                           93
-Smiths                      How Soon Is Now?                                           88
+Smiths                      How Soon Is Now?                                           89
+R.E.M                       Stand.                                                     86
 Bruce Springsteen           Hungry Heart                                               85
-R.E.M                       Stand.                                                     85
-Bob Marley and The Wailers  Three Little Birds                                         82
+Bob Marley and The Wailers  Three Little Birds                                         83
+Smiths                      Ask                                                        82
 Queen                       Hammer To Fall                                             81
-Smiths                      Ask                                                        81
 Smiths                      Heaven Knows I'm Miserable Now                             75
-Cure                        In Between Days                                            70
-Tracy Chapman               Talkin' 'bout A Revolution                                 44
+Cure                        In Between Days                                            71
+Tracy Chapman               Talkin' 'bout A Revolution                                 45
 Tracy Chapman               Baby Can I Hold You                                        37
-Bad Manners                 Lip Up Fatty                                               24
+Bad Manners                 Lip Up Fatty                                               25
 Rick James                  Superfreak                                                 21
 Christopher Cross           Ride Like The Wind                                         17
 Cure                        Why Can't I Be You                                         16
@@ -33,10 +33,10 @@ New Order                   Bizarre Love Triangle                               
 Stevie Nicks                Edge Of Seventeen                                          14
 Clash                       I Fought The Law                                           13
 Def Leppard                 Love Bites                                                 13
+Inxs and Jimmy Barnes       Good Times                                                 13
 Janet Jackson               Rhythm Nation                                              13
 A Flock Of Seagulls         I Ran                                                      12
 Depeche Mode                Shake The Disease                                          12
-Inxs and Jimmy Barnes       Good Times                                                 12
 Smiths                      The Boy With A Thorn In His Side                           11
 Talking Heads               Burning Down The House                                     11
 Billy Idol                  Eyes Without A Face                                        10
@@ -163,6 +163,7 @@ Level 42                    Take A Look                                         
 Luther Vandross             She Won't Talk To Me                                        1
 Madness                     The Ghost Train                                             1
 Mary Jane Girls             All Night Long                                              1
+Mel Smith and Kim Wilde     Rockin' Around The Christmas Tree                           1
 Miami Sound Machine         Bad Boy                                                     1
 Michael Jackson             Man In The Mirror                                           1
 Michael Jackson             Thriller                                                    1
@@ -186,6 +187,7 @@ Prince                      Partyman                                            
 Psychedelic Furs            Love My Way                                                 1
 Public Enemy                Bring The Noise                                             1
 Queen                       Scandal                                                     1
+Queen                       Thank God It's Christmas                                    1
 Rolling Stones              Rock and a Hard Place                                       1
 Roman Holiday               Don't Try To Stop It                                        1
 Rush                        Tom Sawyer                                                  1

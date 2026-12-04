@@ -24,15 +24,15 @@ Big Country                 East Of Eden                                        
 Big Country                 Just A Shadow                                               1
 Billy Idol                  Eyes Without A Face                                        10
 Billy Joel                  The Longest Time                                            2
-Bob Marley and The Wailers  Could You Be Loved                                        176
+Bob Marley and The Wailers  Could You Be Loved                                        177
 Bob Marley and The Wailers  Redemption Song                                             1
 Bob Marley and The Wailers  Three Little Birds                                         83
-Bodysnatchers               Let's Do Rock Steady                                       10
+Bodysnatchers               Let's Do Rock Steady                                       11
 Bon Jovi                    Bad Medicine                                              111
 Bon Jovi                    Lay Your Hands On Me                                        1
 Bon Jovi                    Never Say Goodbye                                           1
 Bow Wow Wow                 C30 C60 C90 Go!                                             1
-Bruce Springsteen           Hungry Heart                                               85
+Bruce Springsteen           Hungry Heart                                               86
 Bruce Springsteen           Spare Parts                                                 1
 Bruce Springsteen           Tunnel Of Love                                              2
 Bryan Adams                 Heat Of The Night                                           1
@@ -53,14 +53,14 @@ Cure                        Lullaby                                             
 Cure                        The Walk                                                    1
 Cure                        Why Can't I Be You                                         16
 Danny Wilson                The Second Summer Of Love                                   1
-Daryl Hall and John Oates   You Make My Dreams                                        138
+Daryl Hall and John Oates   You Make My Dreams                                        139
 David Bowie                 Magic Dance                                                 2
 David Bowie                 Scary Monsters                                              1
 De La Soul                  Me Myself & I                                               3
 Deacon Blue                 Love And Regret                                             1
 Debbie Gibson               Foolish Beat                                                1
 Def Leppard                 Love Bites                                                 13
-Depeche Mode                Personal Jesus                                            111
+Depeche Mode                Personal Jesus                                            112
 Depeche Mode                Shake The Disease                                          12
 Desireless                  Voyage Voyage                                               1
 Devo                        Whip It                                                     1
@@ -76,7 +76,7 @@ Elton John                  Sacrifice                                           
 Elvis Costello              Everyday I Write The Book                                   3
 Eurythmics                  Don't Ask Me Why                                            1
 Eurythmics                  Revival                                                     1
-Fleetwood Mac               Everywhere                                                166
+Fleetwood Mac               Everywhere                                                167
 Fleetwood Mac               Gypsy                                                       4
 Fleetwood Mac               Seven Wonders                                               1
 Freddie Mercury             Barcelona                                                   2
@@ -95,7 +95,7 @@ Guns N Roses                Patience                                            
 H20                         I Dream To Sleep                                            1
 Haircut 100                 Nobody's Fool                                               1
 Hall and Oates              Kiss On My List                                             2
-Hall and Oates              Out Of Touch                                              113
+Hall and Oates              Out Of Touch                                              114
 Howard Jones                Life In One Day                                             1
 Huey Lewis and The News     Back In Time                                                2
 Human League                Louise                                                      1
@@ -106,7 +106,7 @@ Jam                         Just Who Is The 5 O'clock Hero                      
 Janet Jackson               Miss You Much                                               2
 Janet Jackson               Rhythm Nation                                              13
 Jocelyn Brown               Somebody Else's Guy                                         1
-Journey                     Don't Stop Believin'                                      222
+Journey                     Don't Stop Believin'                                      223
 Journey                     Who's Crying Now                                            1
 Judas Priest                You've Got Another Thing Comin                              1
 Kate Bush                   Sat In Your Lap                                             1
@@ -149,10 +149,10 @@ Prince                      Controversy                                         
 Prince                      I Would Die 4 U                                             9
 Prince                      Nothing Compares 2 U                                        2
 Prince                      Partyman                                                    1
-Proclaimers                 I'm Gonna Be                                              185
+Proclaimers                 I'm Gonna Be                                              186
 Psychedelic Furs            Love My Way                                                 1
 Public Enemy                Bring The Noise                                             1
-Queen                       Hammer To Fall                                             81
+Queen                       Hammer To Fall                                             82
 Queen                       Las Palabras de Amor                                        2
 Queen                       Scandal                                                     1
 Queen                       Thank God It's Christmas                                    1
@@ -196,7 +196,7 @@ Supertramp                  It's Raining Again                                  
 Suzanne Vega                Left Of Center                                              1
 T'P*u                       I Will Be With You                                          1
 T'Pau                       Secret Garden                                               1
-Talk Talk                   It's My Life                                              197
+Talk Talk                   It's My Life                                              198
 Talking Heads               Burning Down The House                                     11
 Teardrop Explodes           Passionate Friend                                           1
 Tears For Fears             Woman In Chains                                             1
@@ -207,7 +207,7 @@ Tom Petty                   Don't Come Around Here No More                      
 Tom Petty                   Free Falling                                              194
 Tone Loc                    Wild Thing                                                  1
 Tracy Chapman               Baby Can I Hold You                                        37
-Tracy Chapman               Talkin' 'bout A Revolution                                 45
+Tracy Chapman               Talkin' 'bout A Revolution                                 46
 U2                          All I Want Is You                                           2
 U2                          Bad                                                         1
 U2                          Fire                                                        1

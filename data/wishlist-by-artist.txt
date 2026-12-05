@@ -26,7 +26,7 @@ Billy Idol                  Eyes Without A Face                                 
 Billy Joel                  The Longest Time                                            2
 Bob Marley and The Wailers  Could You Be Loved                                        177
 Bob Marley and The Wailers  Redemption Song                                             1
-Bob Marley and The Wailers  Three Little Birds                                         83
+Bob Marley and The Wailers  Three Little Birds                                         85
 Bodysnatchers               Let's Do Rock Steady                                       11
 Bon Jovi                    Bad Medicine                                              111
 Bon Jovi                    Lay Your Hands On Me                                        1
@@ -39,6 +39,7 @@ Bryan Adams                 Heat Of The Night                                   
 Bryan Ferry                 Don't Stop The Dance                                        1
 Cameo                       Candy                                                       1
 Change and Luther Vandross  The Glow Of Love                                            1
+Chris Rea                   Driving Home For Christmas                                  1
 Chris Rea                   On The Beach                                                3
 Christopher Cross           Ride Like The Wind                                         17
 Clash                       I Fought The Law                                           13
@@ -48,10 +49,10 @@ Creatures                   Miss The Girl                                       
 Culture Club                I'll Tumble 4 Ya                                            3
 Cure                        A Forest                                                    3
 Cure                        In Between Days                                            71
-Cure                        Just Like Heaven                                           93
+Cure                        Just Like Heaven                                           94
 Cure                        Lullaby                                                    10
 Cure                        The Walk                                                    1
-Cure                        Why Can't I Be You                                         16
+Cure                        Why Can't I Be You                                         17
 Danny Wilson                The Second Summer Of Love                                   1
 Daryl Hall and John Oates   You Make My Dreams                                        139
 David Bowie                 Magic Dance                                                 2
@@ -106,7 +107,7 @@ Jam                         Just Who Is The 5 O'clock Hero                      
 Janet Jackson               Miss You Much                                               2
 Janet Jackson               Rhythm Nation                                              13
 Jocelyn Brown               Somebody Else's Guy                                         1
-Journey                     Don't Stop Believin'                                      223
+Journey                     Don't Stop Believin'                                      225
 Journey                     Who's Crying Now                                            1
 Judas Priest                You've Got Another Thing Comin                              1
 Kate Bush                   Sat In Your Lap                                             1
@@ -118,12 +119,12 @@ Kool and The Gang           Big Fun                                             
 Level 42                    Heaven In My Hands                                          1
 Level 42                    Take A Look                                                 1
 Lightning Seeds             Pure                                                      111
-Luther Vandross             Never Too Much                                             97
+Luther Vandross             Never Too Much                                             98
 Luther Vandross             She Won't Talk To Me                                        1
 Madness                     Shut Up                                                     2
 Madness                     The Ghost Train                                             1
 Mary Jane Girls             All Night Long                                              1
-Mel Smith and Kim Wilde     Rockin' Around The Christmas Tree                           1
+Mel Smith and Kim Wilde     Rockin' Around The Christmas Tree                           2
 Miami Sound Machine         Bad Boy                                                     1
 Michael Jackson             Man In The Mirror                                           1
 Michael Jackson             Thriller                                                    1
@@ -180,8 +181,8 @@ Smiths                      Please, Please, Please, Let Me Get What I Want      
 Smiths                      Stop Me If You Think You've Heard This One Before           2
 Smiths                      Stop Me If You've Heard This One Before                     8
 Smiths                      That Joke Isn't Funny Anymore                               1
-Smiths                      The Boy With A Thorn In His Side                           11
-Smiths                      There Is A Light That Never Goes Out                       10
+Smiths                      The Boy With A Thorn In His Side                           12
+Smiths                      There Is A Light That Never Goes Out                       11
 Smiths                      This Charming Man                                         108
 Smiths                      William, It Was Really Nothing                              8
 Spandau Ballet              Fight For Ourselves                                         1
@@ -196,7 +197,7 @@ Supertramp                  It's Raining Again                                  
 Suzanne Vega                Left Of Center                                              1
 T'P*u                       I Will Be With You                                          1
 T'Pau                       Secret Garden                                               1
-Talk Talk                   It's My Life                                              198
+Talk Talk                   It's My Life                                              199
 Talking Heads               Burning Down The House                                     11
 Teardrop Explodes           Passionate Friend                                           1
 Tears For Fears             Woman In Chains                                             1
@@ -204,7 +205,7 @@ Thompson Twins              Lay Your Hands On Me                                
 Throwing Muses              Dizzy                                                       2
 Tom Browne                  Funkin For Jamaica                                          1
 Tom Petty                   Don't Come Around Here No More                              2
-Tom Petty                   Free Falling                                              194
+Tom Petty                   Free Falling                                              196
 Tone Loc                    Wild Thing                                                  1
 Tracy Chapman               Baby Can I Hold You                                        37
 Tracy Chapman               Talkin' 'bout A Revolution                                 46

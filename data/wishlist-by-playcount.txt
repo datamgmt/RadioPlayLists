@@ -1,8 +1,8 @@
           artist                                  title                        play_count
 --------------------------  -------------------------------------------------  ----------
-Journey                     Don't Stop Believin'                                      223
-Talk Talk                   It's My Life                                              198
-Tom Petty                   Free Falling                                              194
+Journey                     Don't Stop Believin'                                      225
+Talk Talk                   It's My Life                                              199
+Tom Petty                   Free Falling                                              196
 Proclaimers                 I'm Gonna Be                                              186
 Bob Marley and The Wailers  Could You Be Loved                                        177
 Fleetwood Mac               Everywhere                                                167
@@ -12,13 +12,13 @@ Depeche Mode                Personal Jesus                                      
 Bon Jovi                    Bad Medicine                                              111
 Lightning Seeds             Pure                                                      111
 Smiths                      This Charming Man                                         108
-Luther Vandross             Never Too Much                                             97
+Luther Vandross             Never Too Much                                             98
 Grandmaster Flash           The Message                                                95
-Cure                        Just Like Heaven                                           93
+Cure                        Just Like Heaven                                           94
 Smiths                      How Soon Is Now?                                           89
 Bruce Springsteen           Hungry Heart                                               86
 R.E.M                       Stand.                                                     86
-Bob Marley and The Wailers  Three Little Birds                                         83
+Bob Marley and The Wailers  Three Little Birds                                         85
 Queen                       Hammer To Fall                                             82
 Smiths                      Ask                                                        82
 Smiths                      Heaven Knows I'm Miserable Now                             75
@@ -28,7 +28,7 @@ Tracy Chapman               Baby Can I Hold You                                 
 Bad Manners                 Lip Up Fatty                                               25
 Rick James                  Superfreak                                                 21
 Christopher Cross           Ride Like The Wind                                         17
-Cure                        Why Can't I Be You                                         16
+Cure                        Why Can't I Be You                                         17
 New Order                   Bizarre Love Triangle                                      16
 Stevie Nicks                Edge Of Seventeen                                          14
 Clash                       I Fought The Law                                           13
@@ -37,14 +37,14 @@ Inxs and Jimmy Barnes       Good Times                                          
 Janet Jackson               Rhythm Nation                                              13
 A Flock Of Seagulls         I Ran                                                      12
 Depeche Mode                Shake The Disease                                          12
+Smiths                      The Boy With A Thorn In His Side                           12
 Bodysnatchers               Let's Do Rock Steady                                       11
-Smiths                      The Boy With A Thorn In His Side                           11
+Smiths                      There Is A Light That Never Goes Out                       11
 Talking Heads               Burning Down The House                                     11
 Billy Idol                  Eyes Without A Face                                        10
 Cure                        Lullaby                                                    10
 Paul Simon                  Diamonds On The Soles Of Her Shoes                         10
 Queen                       Who Wants To Live Forever                                  10
-Smiths                      There Is A Light That Never Goes Out                       10
 Yello                       Oh Yeah                                                    10
 Prince                      I Would Die 4 U                                             9
 Inxs                        Never Tear Us Apart                                         8
@@ -82,6 +82,7 @@ Hall and Oates              Kiss On My List                                     
 Huey Lewis and The News     Back In Time                                                2
 Janet Jackson               Miss You Much                                               2
 Madness                     Shut Up                                                     2
+Mel Smith and Kim Wilde     Rockin' Around The Christmas Tree                           2
 Pat Benatar                 All Fired Up                                                2
 Prince                      Nothing Compares 2 U                                        2
 Queen                       Las Palabras de Amor                                        2
@@ -118,6 +119,7 @@ Bryan Adams                 Heat Of The Night                                   
 Bryan Ferry                 Don't Stop The Dance                                        1
 Cameo                       Candy                                                       1
 Change and Luther Vandross  The Glow Of Love                                            1
+Chris Rea                   Driving Home For Christmas                                  1
 Clash                       Train In Vain                                               1
 Cool Notes                  In Your Car                                                 1
 Cure                        The Walk                                                    1
@@ -163,7 +165,6 @@ Level 42                    Take A Look                                         
 Luther Vandross             She Won't Talk To Me                                        1
 Madness                     The Ghost Train                                             1
 Mary Jane Girls             All Night Long                                              1
-Mel Smith and Kim Wilde     Rockin' Around The Christmas Tree                           1
 Miami Sound Machine         Bad Boy                                                     1
 Michael Jackson             Man In The Mirror                                           1
 Michael Jackson             Thriller                                                    1

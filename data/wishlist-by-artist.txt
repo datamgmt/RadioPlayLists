@@ -28,7 +28,7 @@ Bob Marley and The Wailers  Could You Be Loved                                  
 Bob Marley and The Wailers  Redemption Song                                             1
 Bob Marley and The Wailers  Three Little Birds                                         85
 Bodysnatchers               Let's Do Rock Steady                                       11
-Bon Jovi                    Bad Medicine                                              111
+Bon Jovi                    Bad Medicine                                              112
 Bon Jovi                    Lay Your Hands On Me                                        1
 Bon Jovi                    Never Say Goodbye                                           1
 Bow Wow Wow                 C30 C60 C90 Go!                                             1
@@ -61,7 +61,7 @@ De La Soul                  Me Myself & I                                       
 Deacon Blue                 Love And Regret                                             1
 Debbie Gibson               Foolish Beat                                                1
 Def Leppard                 Love Bites                                                 13
-Depeche Mode                Personal Jesus                                            112
+Depeche Mode                Personal Jesus                                            113
 Depeche Mode                Shake The Disease                                          12
 Desireless                  Voyage Voyage                                               1
 Devo                        Whip It                                                     1
@@ -90,13 +90,13 @@ Gerard McMann               Cry Little Sister                                   
 Gladys Knight               Bourgie Bourgie                                             1
 Glenn Frey                  Smugglers Blues                                             1
 Go gos                      Our Lips Are Sealed                                         1
-Grandmaster Flash           The Message                                                95
+Grandmaster Flash           The Message                                                96
 Guns N Roses                Nightrain                                                   1
 Guns N Roses                Patience                                                    1
 H20                         I Dream To Sleep                                            1
 Haircut 100                 Nobody's Fool                                               1
 Hall and Oates              Kiss On My List                                             2
-Hall and Oates              Out Of Touch                                              114
+Hall and Oates              Out Of Touch                                              115
 Howard Jones                Life In One Day                                             1
 Huey Lewis and The News     Back In Time                                                2
 Human League                Louise                                                      1
@@ -118,13 +118,13 @@ Kirsty MacColl              Free World                                          
 Kool and The Gang           Big Fun                                                     1
 Level 42                    Heaven In My Hands                                          1
 Level 42                    Take A Look                                                 1
-Lightning Seeds             Pure                                                      111
+Lightning Seeds             Pure                                                      112
 Luther Vandross             Never Too Much                                             98
 Luther Vandross             She Won't Talk To Me                                        1
 Madness                     Shut Up                                                     2
 Madness                     The Ghost Train                                             1
 Mary Jane Girls             All Night Long                                              1
-Mel Smith and Kim Wilde     Rockin' Around The Christmas Tree                           2
+Mel Smith and Kim Wilde     Rockin' Around The Christmas Tree                           3
 Miami Sound Machine         Bad Boy                                                     1
 Michael Jackson             Man In The Mirror                                           1
 Michael Jackson             Thriller                                                    1
@@ -153,14 +153,14 @@ Prince                      Partyman                                            
 Proclaimers                 I'm Gonna Be                                              186
 Psychedelic Furs            Love My Way                                                 1
 Public Enemy                Bring The Noise                                             1
-Queen                       Hammer To Fall                                             82
+Queen                       Hammer To Fall                                             83
 Queen                       Las Palabras de Amor                                        2
 Queen                       Scandal                                                     1
-Queen                       Thank God It's Christmas                                    1
+Queen                       Thank God It's Christmas                                    2
 Queen                       The Invisible Man                                           2
 Queen                       Who Wants To Live Forever                                  10
 R.E.M                       Stand.                                                     86
-Rick James                  Superfreak                                                 21
+Rick James                  Superfreak                                                 22
 Rolling Stones              Rock and a Hard Place                                       1
 Rolling Stones              She's So Cold                                               2
 Roman Holiday               Don't Try To Stop It                                        1
@@ -175,7 +175,7 @@ Sinead O'Connor             Mandinka                                            
 Skipworth and Turner        Thinking About Your Love                                    1
 Smiths                      Ask                                                        82
 Smiths                      Heaven Knows I'm Miserable Now                             75
-Smiths                      How Soon Is Now?                                           89
+Smiths                      How Soon Is Now?                                           90
 Smiths                      I Started Something I Couldn't Finish                       2
 Smiths                      Please, Please, Please, Let Me Get What I Want              8
 Smiths                      Stop Me If You Think You've Heard This One Before           2
@@ -211,6 +211,7 @@ Tracy Chapman               Baby Can I Hold You                                 
 Tracy Chapman               Talkin' 'bout A Revolution                                 46
 U2                          All I Want Is You                                           2
 U2                          Bad                                                         1
+U2                          Christmas                                                   1
 U2                          Fire                                                        1
 U2                          Gloria                                                      1
 Ub40                        Don't Let It Pass You By                                    1

@@ -7,26 +7,26 @@ Proclaimers                 I'm Gonna Be                                        
 Bob Marley and The Wailers  Could You Be Loved                                        177
 Fleetwood Mac               Everywhere                                                167
 Daryl Hall and John Oates   You Make My Dreams                                        139
-Hall and Oates              Out Of Touch                                              114
-Depeche Mode                Personal Jesus                                            112
-Bon Jovi                    Bad Medicine                                              111
-Lightning Seeds             Pure                                                      111
+Hall and Oates              Out Of Touch                                              115
+Depeche Mode                Personal Jesus                                            113
+Bon Jovi                    Bad Medicine                                              112
+Lightning Seeds             Pure                                                      112
 Smiths                      This Charming Man                                         108
 Luther Vandross             Never Too Much                                             98
-Grandmaster Flash           The Message                                                95
+Grandmaster Flash           The Message                                                96
 Cure                        Just Like Heaven                                           94
-Smiths                      How Soon Is Now?                                           89
+Smiths                      How Soon Is Now?                                           90
 Bruce Springsteen           Hungry Heart                                               86
 R.E.M                       Stand.                                                     86
 Bob Marley and The Wailers  Three Little Birds                                         85
-Queen                       Hammer To Fall                                             82
+Queen                       Hammer To Fall                                             83
 Smiths                      Ask                                                        82
 Smiths                      Heaven Knows I'm Miserable Now                             75
 Cure                        In Between Days                                            71
 Tracy Chapman               Talkin' 'bout A Revolution                                 46
 Tracy Chapman               Baby Can I Hold You                                        37
 Bad Manners                 Lip Up Fatty                                               25
-Rick James                  Superfreak                                                 21
+Rick James                  Superfreak                                                 22
 Christopher Cross           Ride Like The Wind                                         17
 Cure                        Why Can't I Be You                                         17
 New Order                   Bizarre Love Triangle                                      16
@@ -65,6 +65,7 @@ Dolly Parton                9 to 5                                              
 Echo and The Bunnymen       Lips Like Sugar                                             3
 Elvis Costello              Everyday I Write The Book                                   3
 Kids from Fame              Hi Fidelity                                                 3
+Mel Smith and Kim Wilde     Rockin' Around The Christmas Tree                           3
 S.O.S. Band                 Just Be Good To Me                                          3
 Sade                        The Sweetest Taboo                                          3
 Simple Minds                Someone Somewhere In Summertime                             3
@@ -82,10 +83,10 @@ Hall and Oates              Kiss On My List                                     
 Huey Lewis and The News     Back In Time                                                2
 Janet Jackson               Miss You Much                                               2
 Madness                     Shut Up                                                     2
-Mel Smith and Kim Wilde     Rockin' Around The Christmas Tree                           2
 Pat Benatar                 All Fired Up                                                2
 Prince                      Nothing Compares 2 U                                        2
 Queen                       Las Palabras de Amor                                        2
+Queen                       Thank God It's Christmas                                    2
 Queen                       The Invisible Man                                           2
 Rolling Stones              She's So Cold                                               2
 Smiths                      I Started Something I Couldn't Finish                       2
@@ -188,7 +189,6 @@ Prince                      Partyman                                            
 Psychedelic Furs            Love My Way                                                 1
 Public Enemy                Bring The Noise                                             1
 Queen                       Scandal                                                     1
-Queen                       Thank God It's Christmas                                    1
 Rolling Stones              Rock and a Hard Place                                       1
 Roman Holiday               Don't Try To Stop It                                        1
 Rush                        Tom Sawyer                                                  1
@@ -212,6 +212,7 @@ Thompson Twins              Lay Your Hands On Me                                
 Tom Browne                  Funkin For Jamaica                                          1
 Tone Loc                    Wild Thing                                                  1
 U2                          Bad                                                         1
+U2                          Christmas                                                   1
 U2                          Fire                                                        1
 U2                          Gloria                                                      1
 Ub40                        Don't Let It Pass You By                                    1

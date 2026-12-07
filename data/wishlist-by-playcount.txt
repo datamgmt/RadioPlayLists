@@ -1,28 +1,28 @@
           artist                                  title                        play_count
 --------------------------  -------------------------------------------------  ----------
 Journey                     Don't Stop Believin'                                      225
-Talk Talk                   It's My Life                                              199
-Tom Petty                   Free Falling                                              196
-Proclaimers                 I'm Gonna Be                                              186
-Bob Marley and The Wailers  Could You Be Loved                                        177
-Fleetwood Mac               Everywhere                                                167
-Daryl Hall and John Oates   You Make My Dreams                                        139
-Hall and Oates              Out Of Touch                                              115
+Talk Talk                   It's My Life                                              200
+Tom Petty                   Free Falling                                              197
+Proclaimers                 I'm Gonna Be                                              187
+Bob Marley and The Wailers  Could You Be Loved                                        178
+Fleetwood Mac               Everywhere                                                168
+Daryl Hall and John Oates   You Make My Dreams                                        140
+Hall and Oates              Out Of Touch                                              116
 Depeche Mode                Personal Jesus                                            113
 Bon Jovi                    Bad Medicine                                              112
 Lightning Seeds             Pure                                                      112
-Smiths                      This Charming Man                                         108
+Smiths                      This Charming Man                                         109
 Luther Vandross             Never Too Much                                             98
 Grandmaster Flash           The Message                                                96
-Cure                        Just Like Heaven                                           94
+Cure                        Just Like Heaven                                           95
 Smiths                      How Soon Is Now?                                           90
+Bob Marley and The Wailers  Three Little Birds                                         86
 Bruce Springsteen           Hungry Heart                                               86
 R.E.M                       Stand.                                                     86
-Bob Marley and The Wailers  Three Little Birds                                         85
 Queen                       Hammer To Fall                                             83
-Smiths                      Ask                                                        82
+Smiths                      Ask                                                        83
 Smiths                      Heaven Knows I'm Miserable Now                             75
-Cure                        In Between Days                                            71
+Cure                        In Between Days                                            72
 Tracy Chapman               Talkin' 'bout A Revolution                                 46
 Tracy Chapman               Baby Can I Hold You                                        37
 Bad Manners                 Lip Up Fatty                                               25
@@ -66,6 +66,7 @@ Echo and The Bunnymen       Lips Like Sugar                                     
 Elvis Costello              Everyday I Write The Book                                   3
 Kids from Fame              Hi Fidelity                                                 3
 Mel Smith and Kim Wilde     Rockin' Around The Christmas Tree                           3
+Queen                       Thank God It's Christmas                                    3
 S.O.S. Band                 Just Be Good To Me                                          3
 Sade                        The Sweetest Taboo                                          3
 Simple Minds                Someone Somewhere In Summertime                             3
@@ -73,6 +74,7 @@ A Guy Called Gerald         Voodoo Ray                                          
 Beat                        Best Friend                                                 2
 Billy Joel                  The Longest Time                                            2
 Bruce Springsteen           Tunnel Of Love                                              2
+Cameo                       Candy                                                       2
 Creatures                   Miss The Girl                                               2
 David Bowie                 Magic Dance                                                 2
 Donna Allen                 Joy And Pain                                                2
@@ -86,7 +88,6 @@ Madness                     Shut Up                                             
 Pat Benatar                 All Fired Up                                                2
 Prince                      Nothing Compares 2 U                                        2
 Queen                       Las Palabras de Amor                                        2
-Queen                       Thank God It's Christmas                                    2
 Queen                       The Invisible Man                                           2
 Rolling Stones              She's So Cold                                               2
 Smiths                      I Started Something I Couldn't Finish                       2
@@ -118,7 +119,6 @@ Bow Wow Wow                 C30 C60 C90 Go!                                     
 Bruce Springsteen           Spare Parts                                                 1
 Bryan Adams                 Heat Of The Night                                           1
 Bryan Ferry                 Don't Stop The Dance                                        1
-Cameo                       Candy                                                       1
 Change and Luther Vandross  The Glow Of Love                                            1
 Chris Rea                   Driving Home For Christmas                                  1
 Clash                       Train In Vain                                               1

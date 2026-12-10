@@ -1,32 +1,32 @@
           artist                                  title                        play_count
 --------------------------  -------------------------------------------------  ----------
-Journey                     Don't Stop Believin'                                      225
-Talk Talk                   It's My Life                                              200
-Tom Petty                   Free Falling                                              197
-Proclaimers                 I'm Gonna Be                                              187
-Bob Marley and The Wailers  Could You Be Loved                                        178
-Fleetwood Mac               Everywhere                                                168
-Daryl Hall and John Oates   You Make My Dreams                                        140
-Hall and Oates              Out Of Touch                                              116
-Depeche Mode                Personal Jesus                                            113
-Bon Jovi                    Bad Medicine                                              112
-Lightning Seeds             Pure                                                      112
-Smiths                      This Charming Man                                         109
+Journey                     Don't Stop Believin'                                      227
+Talk Talk                   It's My Life                                              202
+Tom Petty                   Free Falling                                              200
+Proclaimers                 I'm Gonna Be                                              189
+Bob Marley and The Wailers  Could You Be Loved                                        180
+Fleetwood Mac               Everywhere                                                170
+Daryl Hall and John Oates   You Make My Dreams                                        142
+Hall and Oates              Out Of Touch                                              117
+Depeche Mode                Personal Jesus                                            114
+Bon Jovi                    Bad Medicine                                              113
+Lightning Seeds             Pure                                                      113
+Smiths                      This Charming Man                                         110
 Luther Vandross             Never Too Much                                             98
-Grandmaster Flash           The Message                                                96
+Grandmaster Flash           The Message                                                97
 Cure                        Just Like Heaven                                           95
 Smiths                      How Soon Is Now?                                           90
-Bob Marley and The Wailers  Three Little Birds                                         86
+Bob Marley and The Wailers  Three Little Birds                                         87
+R.E.M                       Stand.                                                     87
 Bruce Springsteen           Hungry Heart                                               86
-R.E.M                       Stand.                                                     86
-Queen                       Hammer To Fall                                             83
-Smiths                      Ask                                                        83
+Queen                       Hammer To Fall                                             84
+Smiths                      Ask                                                        84
 Smiths                      Heaven Knows I'm Miserable Now                             75
 Cure                        In Between Days                                            72
 Tracy Chapman               Talkin' 'bout A Revolution                                 46
 Tracy Chapman               Baby Can I Hold You                                        37
 Bad Manners                 Lip Up Fatty                                               25
-Rick James                  Superfreak                                                 22
+Rick James                  Superfreak                                                 23
 Christopher Cross           Ride Like The Wind                                         17
 Cure                        Why Can't I Be You                                         17
 New Order                   Bizarre Love Triangle                                      16
@@ -38,8 +38,8 @@ Janet Jackson               Rhythm Nation                                       
 A Flock Of Seagulls         I Ran                                                      12
 Depeche Mode                Shake The Disease                                          12
 Smiths                      The Boy With A Thorn In His Side                           12
+Smiths                      There Is A Light That Never Goes Out                       12
 Bodysnatchers               Let's Do Rock Steady                                       11
-Smiths                      There Is A Light That Never Goes Out                       11
 Talking Heads               Burning Down The House                                     11
 Billy Idol                  Eyes Without A Face                                        10
 Cure                        Lullaby                                                    10
@@ -47,15 +47,17 @@ Paul Simon                  Diamonds On The Soles Of Her Shoes                  
 Queen                       Who Wants To Live Forever                                  10
 Yello                       Oh Yeah                                                    10
 Prince                      I Would Die 4 U                                             9
+Smiths                      William, It Was Really Nothing                              9
 Inxs                        Never Tear Us Apart                                         8
 Smiths                      Please, Please, Please, Let Me Get What I Want              8
 Smiths                      Stop Me If You've Heard This One Before                     8
-Smiths                      William, It Was Really Nothing                              8
 Stranglers                  Always The Sun                                              8
 Beloved                     The Sun Rising                                              5
 Style Council               Long Hot Summer                                             5
 Abba                        Lay All Your Love On Me                                     4
 Fleetwood Mac               Gypsy                                                       4
+Mel Smith and Kim Wilde     Rockin' Around The Christmas Tree                           4
+Queen                       Thank God It's Christmas                                    4
 Chris Rea                   On The Beach                                                3
 Culture Club                I'll Tumble 4 Ya                                            3
 Cure                        A Forest                                                    3
@@ -65,12 +67,11 @@ Dolly Parton                9 to 5                                              
 Echo and The Bunnymen       Lips Like Sugar                                             3
 Elvis Costello              Everyday I Write The Book                                   3
 Kids from Fame              Hi Fidelity                                                 3
-Mel Smith and Kim Wilde     Rockin' Around The Christmas Tree                           3
-Queen                       Thank God It's Christmas                                    3
 S.O.S. Band                 Just Be Good To Me                                          3
 Sade                        The Sweetest Taboo                                          3
 Simple Minds                Someone Somewhere In Summertime                             3
 A Guy Called Gerald         Voodoo Ray                                                  2
+Aztec Camera                Walk Out To Winter                                          2
 Beat                        Best Friend                                                 2
 Billy Joel                  The Longest Time                                            2
 Bruce Springsteen           Tunnel Of Love                                              2
@@ -102,7 +103,6 @@ Aerosmith                   Janie's Got A Gun                                   
 All About Eve               Martha's Harbour                                            1
 Assembly                    Never Never                                                 1
 Associates                  18 Carat Love Affair                                        1
-Aztec Camera                Walk Out To Winter                                          1
 B52s                        Give Me Back My Man                                         1
 Bad Manners                 Ne-ne Na-na Na-na Nu-nu                                     1
 Bananarama                  Love, Truth And Honesty                                     1
@@ -153,6 +153,7 @@ Howard Jones                Life In One Day                                     
 Human League                Louise                                                      1
 Iron Maiden                 Aces High                                                   1
 Jam                         Just Who Is The 5 O'clock Hero                              1
+Jets                        Rockin' Around The Christmas Tree                           1
 Jocelyn Brown               Somebody Else's Guy                                         1
 Journey                     Who's Crying Now                                            1
 Judas Priest                You've Got Another Thing Comin                              1

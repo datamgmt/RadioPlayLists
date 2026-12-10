@@ -9,7 +9,7 @@ Aerosmith                   Janie's Got A Gun                                   
 All About Eve               Martha's Harbour                                            1
 Assembly                    Never Never                                                 1
 Associates                  18 Carat Love Affair                                        1
-Aztec Camera                Walk Out To Winter                                          1
+Aztec Camera                Walk Out To Winter                                          2
 B52s                        Give Me Back My Man                                         1
 Bad Manners                 Lip Up Fatty                                               25
 Bad Manners                 Ne-ne Na-na Na-na Nu-nu                                     1
@@ -24,11 +24,11 @@ Big Country                 East Of Eden                                        
 Big Country                 Just A Shadow                                               1
 Billy Idol                  Eyes Without A Face                                        10
 Billy Joel                  The Longest Time                                            2
-Bob Marley and The Wailers  Could You Be Loved                                        178
+Bob Marley and The Wailers  Could You Be Loved                                        180
 Bob Marley and The Wailers  Redemption Song                                             1
-Bob Marley and The Wailers  Three Little Birds                                         86
+Bob Marley and The Wailers  Three Little Birds                                         87
 Bodysnatchers               Let's Do Rock Steady                                       11
-Bon Jovi                    Bad Medicine                                              112
+Bon Jovi                    Bad Medicine                                              113
 Bon Jovi                    Lay Your Hands On Me                                        1
 Bon Jovi                    Never Say Goodbye                                           1
 Bow Wow Wow                 C30 C60 C90 Go!                                             1
@@ -54,14 +54,14 @@ Cure                        Lullaby                                             
 Cure                        The Walk                                                    1
 Cure                        Why Can't I Be You                                         17
 Danny Wilson                The Second Summer Of Love                                   1
-Daryl Hall and John Oates   You Make My Dreams                                        140
+Daryl Hall and John Oates   You Make My Dreams                                        142
 David Bowie                 Magic Dance                                                 2
 David Bowie                 Scary Monsters                                              1
 De La Soul                  Me Myself & I                                               3
 Deacon Blue                 Love And Regret                                             1
 Debbie Gibson               Foolish Beat                                                1
 Def Leppard                 Love Bites                                                 13
-Depeche Mode                Personal Jesus                                            113
+Depeche Mode                Personal Jesus                                            114
 Depeche Mode                Shake The Disease                                          12
 Desireless                  Voyage Voyage                                               1
 Devo                        Whip It                                                     1
@@ -77,7 +77,7 @@ Elton John                  Sacrifice                                           
 Elvis Costello              Everyday I Write The Book                                   3
 Eurythmics                  Don't Ask Me Why                                            1
 Eurythmics                  Revival                                                     1
-Fleetwood Mac               Everywhere                                                168
+Fleetwood Mac               Everywhere                                                170
 Fleetwood Mac               Gypsy                                                       4
 Fleetwood Mac               Seven Wonders                                               1
 Freddie Mercury             Barcelona                                                   2
@@ -90,13 +90,13 @@ Gerard McMann               Cry Little Sister                                   
 Gladys Knight               Bourgie Bourgie                                             1
 Glenn Frey                  Smugglers Blues                                             1
 Go gos                      Our Lips Are Sealed                                         1
-Grandmaster Flash           The Message                                                96
+Grandmaster Flash           The Message                                                97
 Guns N Roses                Nightrain                                                   1
 Guns N Roses                Patience                                                    1
 H20                         I Dream To Sleep                                            1
 Haircut 100                 Nobody's Fool                                               1
 Hall and Oates              Kiss On My List                                             2
-Hall and Oates              Out Of Touch                                              116
+Hall and Oates              Out Of Touch                                              117
 Howard Jones                Life In One Day                                             1
 Huey Lewis and The News     Back In Time                                                2
 Human League                Louise                                                      1
@@ -106,8 +106,9 @@ Iron Maiden                 Aces High                                           
 Jam                         Just Who Is The 5 O'clock Hero                              1
 Janet Jackson               Miss You Much                                               2
 Janet Jackson               Rhythm Nation                                              13
+Jets                        Rockin' Around The Christmas Tree                           1
 Jocelyn Brown               Somebody Else's Guy                                         1
-Journey                     Don't Stop Believin'                                      225
+Journey                     Don't Stop Believin'                                      227
 Journey                     Who's Crying Now                                            1
 Judas Priest                You've Got Another Thing Comin                              1
 Kate Bush                   Sat In Your Lap                                             1
@@ -118,13 +119,13 @@ Kirsty MacColl              Free World                                          
 Kool and The Gang           Big Fun                                                     1
 Level 42                    Heaven In My Hands                                          1
 Level 42                    Take A Look                                                 1
-Lightning Seeds             Pure                                                      112
+Lightning Seeds             Pure                                                      113
 Luther Vandross             Never Too Much                                             98
 Luther Vandross             She Won't Talk To Me                                        1
 Madness                     Shut Up                                                     2
 Madness                     The Ghost Train                                             1
 Mary Jane Girls             All Night Long                                              1
-Mel Smith and Kim Wilde     Rockin' Around The Christmas Tree                           3
+Mel Smith and Kim Wilde     Rockin' Around The Christmas Tree                           4
 Miami Sound Machine         Bad Boy                                                     1
 Michael Jackson             Man In The Mirror                                           1
 Michael Jackson             Thriller                                                    1
@@ -150,17 +151,17 @@ Prince                      Controversy                                         
 Prince                      I Would Die 4 U                                             9
 Prince                      Nothing Compares 2 U                                        2
 Prince                      Partyman                                                    1
-Proclaimers                 I'm Gonna Be                                              187
+Proclaimers                 I'm Gonna Be                                              189
 Psychedelic Furs            Love My Way                                                 1
 Public Enemy                Bring The Noise                                             1
-Queen                       Hammer To Fall                                             83
+Queen                       Hammer To Fall                                             84
 Queen                       Las Palabras de Amor                                        2
 Queen                       Scandal                                                     1
-Queen                       Thank God It's Christmas                                    3
+Queen                       Thank God It's Christmas                                    4
 Queen                       The Invisible Man                                           2
 Queen                       Who Wants To Live Forever                                  10
-R.E.M                       Stand.                                                     86
-Rick James                  Superfreak                                                 22
+R.E.M                       Stand.                                                     87
+Rick James                  Superfreak                                                 23
 Rolling Stones              Rock and a Hard Place                                       1
 Rolling Stones              She's So Cold                                               2
 Roman Holiday               Don't Try To Stop It                                        1
@@ -173,7 +174,7 @@ Simple Minds                Someone Somewhere In Summertime                     
 Simple Minds                Sweat In Bullet                                             1
 Sinead O'Connor             Mandinka                                                    1
 Skipworth and Turner        Thinking About Your Love                                    1
-Smiths                      Ask                                                        83
+Smiths                      Ask                                                        84
 Smiths                      Heaven Knows I'm Miserable Now                             75
 Smiths                      How Soon Is Now?                                           90
 Smiths                      I Started Something I Couldn't Finish                       2
@@ -182,9 +183,9 @@ Smiths                      Stop Me If You Think You've Heard This One Before   
 Smiths                      Stop Me If You've Heard This One Before                     8
 Smiths                      That Joke Isn't Funny Anymore                               1
 Smiths                      The Boy With A Thorn In His Side                           12
-Smiths                      There Is A Light That Never Goes Out                       11
-Smiths                      This Charming Man                                         109
-Smiths                      William, It Was Really Nothing                              8
+Smiths                      There Is A Light That Never Goes Out                       12
+Smiths                      This Charming Man                                         110
+Smiths                      William, It Was Really Nothing                              9
 Spandau Ballet              Fight For Ourselves                                         1
 Spandau Ballet              I'll Fly For You                                            1
 Specials                    Rat Race                                                    1
@@ -197,7 +198,7 @@ Supertramp                  It's Raining Again                                  
 Suzanne Vega                Left Of Center                                              1
 T'P*u                       I Will Be With You                                          1
 T'Pau                       Secret Garden                                               1
-Talk Talk                   It's My Life                                              200
+Talk Talk                   It's My Life                                              202
 Talking Heads               Burning Down The House                                     11
 Teardrop Explodes           Passionate Friend                                           1
 Tears For Fears             Woman In Chains                                             1
@@ -205,7 +206,7 @@ Thompson Twins              Lay Your Hands On Me                                
 Throwing Muses              Dizzy                                                       2
 Tom Browne                  Funkin For Jamaica                                          1
 Tom Petty                   Don't Come Around Here No More                              2
-Tom Petty                   Free Falling                                              197
+Tom Petty                   Free Falling                                              200
 Tone Loc                    Wild Thing                                                  1
 Tracy Chapman               Baby Can I Hold You                                        37
 Tracy Chapman               Talkin' 'bout A Revolution                                 46

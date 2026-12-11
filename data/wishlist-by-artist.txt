@@ -39,7 +39,7 @@ Bryan Adams                 Heat Of The Night                                   
 Bryan Ferry                 Don't Stop The Dance                                        1
 Cameo                       Candy                                                       2
 Change and Luther Vandross  The Glow Of Love                                            1
-Chris Rea                   Driving Home For Christmas                                  1
+Chris Rea                   Driving Home For Christmas                                  2
 Chris Rea                   On The Beach                                                3
 Christopher Cross           Ride Like The Wind                                         17
 Clash                       I Fought The Law                                           13
@@ -48,7 +48,7 @@ Cool Notes                  In Your Car                                         
 Creatures                   Miss The Girl                                               2
 Culture Club                I'll Tumble 4 Ya                                            3
 Cure                        A Forest                                                    3
-Cure                        In Between Days                                            72
+Cure                        In Between Days                                            73
 Cure                        Just Like Heaven                                           95
 Cure                        Lullaby                                                    10
 Cure                        The Walk                                                    1
@@ -77,7 +77,7 @@ Elton John                  Sacrifice                                           
 Elvis Costello              Everyday I Write The Book                                   3
 Eurythmics                  Don't Ask Me Why                                            1
 Eurythmics                  Revival                                                     1
-Fleetwood Mac               Everywhere                                                170
+Fleetwood Mac               Everywhere                                                171
 Fleetwood Mac               Gypsy                                                       4
 Fleetwood Mac               Seven Wonders                                               1
 Freddie Mercury             Barcelona                                                   2
@@ -90,7 +90,7 @@ Gerard McMann               Cry Little Sister                                   
 Gladys Knight               Bourgie Bourgie                                             1
 Glenn Frey                  Smugglers Blues                                             1
 Go gos                      Our Lips Are Sealed                                         1
-Grandmaster Flash           The Message                                                97
+Grandmaster Flash           The Message                                                98
 Guns N Roses                Nightrain                                                   1
 Guns N Roses                Patience                                                    1
 H20                         I Dream To Sleep                                            1
@@ -198,7 +198,7 @@ Supertramp                  It's Raining Again                                  
 Suzanne Vega                Left Of Center                                              1
 T'P*u                       I Will Be With You                                          1
 T'Pau                       Secret Garden                                               1
-Talk Talk                   It's My Life                                              202
+Talk Talk                   It's My Life                                              203
 Talking Heads               Burning Down The House                                     11
 Teardrop Explodes           Passionate Friend                                           1
 Tears For Fears             Woman In Chains                                             1
@@ -208,7 +208,7 @@ Tom Browne                  Funkin For Jamaica                                  
 Tom Petty                   Don't Come Around Here No More                              2
 Tom Petty                   Free Falling                                              200
 Tone Loc                    Wild Thing                                                  1
-Tracy Chapman               Baby Can I Hold You                                        37
+Tracy Chapman               Baby Can I Hold You                                        38
 Tracy Chapman               Talkin' 'bout A Revolution                                 46
 U2                          All I Want Is You                                           2
 U2                          Bad                                                         1
@@ -228,5 +228,5 @@ Wee Papa Girl Rappers       Wee Rule                                            
 Wham!                       Where Did Your Heart Go?                                    1
 Who                         Eminence Front                                              1
 Wonder Stuff                Don't Let Me Down Gently                                    1
-Yello                       Oh Yeah                                                    10
+Yello                       Oh Yeah                                                    11
 Yellow Magic Orchestra      Computer Game                                               1
